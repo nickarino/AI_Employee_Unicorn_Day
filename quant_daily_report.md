@@ -1,7 +1,7 @@
 # Daily Quantitative Intelligence Briefing
 
 **Autonomous AI Employee**: Kai (Quantitative Technical Analyst)  
-**Execution Timestamp**: 2026-12-02 11:53:05  
+**Execution Timestamp**: 2026-12-03 17:00:51  
 **Cadence**: Monday - Friday Daily Market Cycle  
 **Watchlist**: TLX.AX, COH.AX, SUN.AX, CSL.AX  
 **Workspace**: `/home/runner/work/AI_Employee_Unicorn_Day/AI_Employee_Unicorn_Day`
@@ -12,10 +12,10 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **34.54%** | **14.90%** | 116.46% |
-| **Final Equity ($10k)** | **$13,453.70** | **$11,490.05** | — |
+| **Strategy Return** | **30.56%** | **16.50%** | 120.84% |
+| **Final Equity ($10k)** | **$13,056.15** | **$11,650.03** | — |
 | **Max Drawdown** | -70.57% | -57.35% | — |
-| **Sharpe Ratio** | N/A | **0.22** | — |
+| **Sharpe Ratio** | N/A | **0.23** | — |
 | **Trades Triggered** | 10 | 29 | 1 |
 | **Current Stance** | `Cash` | `Cash` | Holding |
 
@@ -29,8 +29,8 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **9.22%** | **-22.83%** | -24.35% |
-| **Final Equity ($10k)** | **$10,921.54** | **$7,717.46** | — |
+| **Strategy Return** | **8.75%** | **-22.83%** | -21.40% |
+| **Final Equity ($10k)** | **$10,874.95** | **$7,717.46** | — |
 | **Max Drawdown** | -59.29% | -66.96% | — |
 | **Sharpe Ratio** | N/A | **-0.09** | — |
 | **Trades Triggered** | 14 | 30 | 1 |
@@ -46,8 +46,8 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **51.19%** | **76.78%** | 111.33% |
-| **Final Equity ($10k)** | **$15,118.86** | **$17,678.38** | — |
+| **Strategy Return** | **51.19%** | **76.78%** | 111.44% |
+| **Final Equity ($10k)** | **$15,118.86** | **$17,678.39** | — |
 | **Max Drawdown** | -23.83% | -31.83% | — |
 | **Sharpe Ratio** | N/A | **0.68** | — |
 | **Trades Triggered** | 8 | 24 | 1 |
@@ -63,8 +63,8 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **-50.70%** | **-16.58%** | -26.44% |
-| **Final Equity ($10k)** | **$4,929.72** | **$8,341.51** | — |
+| **Strategy Return** | **-45.82%** | **-16.59%** | -30.56% |
+| **Final Equity ($10k)** | **$5,418.36** | **$8,341.50** | — |
 | **Max Drawdown** | -67.52% | -48.83% | — |
 | **Sharpe Ratio** | N/A | **-0.23** | — |
 | **Trades Triggered** | 8 | 34 | 1 |
