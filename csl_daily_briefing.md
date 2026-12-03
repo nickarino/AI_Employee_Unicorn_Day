@@ -1062,3 +1062,10 @@ Error: GEMINI_API_KEY environment variable not found.
 *Generated at 2026-12-02 11:05:48*
 
 Error: GEMINI_API_KEY environment variable not found.
+
+---
+
+## Daily Financial Briefing: Thursday, 03 December 2026
+*Generated at 2026-12-03 16:23:50*
+
+Error: GEMINI_API_KEY environment variable not found.
