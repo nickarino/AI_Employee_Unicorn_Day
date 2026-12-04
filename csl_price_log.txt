@@ -609,3 +609,4 @@
 [2026-11-26 15:33:37] CSL.AX: $207.10 AUD | Change: -0.90 (-0.43%) | Day Range: [$204.05 - $207.99] | Vol: 452,787 | Market: OPEN
 [2026-11-27 15:37:14] CSL.AX: $208.08 AUD | Change: -0.74 (-0.35%) | Day Range: [$208.00 - $210.58] | Vol: 747,062 | Market: OPEN
 [2026-11-30 14:49:33] CSL.AX: $205.75 AUD | Change: -1.12 (-0.54%) | Day Range: [$203.51 - $207.10] | Vol: 470,702 | Market: OPEN
+[2026-12-04 11:26:24] CSL.AX: $193.66 AUD | Change: +3.46 (+1.82%) | Day Range: [$190.28 - $194.50] | Vol: 477,185 | Market: OPEN
