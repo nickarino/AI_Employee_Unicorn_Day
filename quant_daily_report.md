@@ -1,7 +1,7 @@
 # Daily Quantitative Intelligence Briefing
 
 **Autonomous AI Employee**: Kai (Quantitative Technical Analyst)  
-**Execution Timestamp**: 2026-12-08 05:05:57  
+**Execution Timestamp**: 2026-12-09 04:31:34  
 **Cadence**: Monday - Friday Daily Market Cycle  
 **Watchlist**: TLX.AX, COH.AX, SUN.AX, CSL.AX  
 **Workspace**: `/home/runner/work/AI_Employee_Unicorn_Day/AI_Employee_Unicorn_Day`
@@ -12,7 +12,7 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **63.65%** | **10.10%** | 94.49% |
+| **Strategy Return** | **63.65%** | **10.10%** | 87.43% |
 | **Final Equity ($10k)** | **$16,364.73** | **$11,010.10** | — |
 | **Max Drawdown** | -70.57% | -57.35% | — |
 | **Sharpe Ratio** | N/A | **0.20** | — |
@@ -29,11 +29,11 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **-5.79%** | **-22.83%** | -21.35% |
-| **Final Equity ($10k)** | **$9,421.05** | **$7,717.46** | — |
+| **Strategy Return** | **9.22%** | **-18.42%** | -21.49% |
+| **Final Equity ($10k)** | **$10,921.54** | **$8,158.21** | — |
 | **Max Drawdown** | -59.29% | -66.96% | — |
-| **Sharpe Ratio** | N/A | **-0.09** | — |
-| **Trades Triggered** | 12 | 30 | 1 |
+| **Sharpe Ratio** | N/A | **-0.05** | — |
+| **Trades Triggered** | 14 | 30 | 1 |
 | **Current Stance** | `Cash` | `Cash` | Holding |
 
 ### Visual Charts Generated
@@ -46,7 +46,7 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **51.19%** | **76.78%** | 112.62% |
+| **Strategy Return** | **51.19%** | **76.78%** | 113.21% |
 | **Final Equity ($10k)** | **$15,118.86** | **$17,678.39** | — |
 | **Max Drawdown** | -23.83% | -31.83% | — |
 | **Sharpe Ratio** | N/A | **0.68** | — |
@@ -63,10 +63,10 @@
 
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
-| **Strategy Return** | **-42.54%** | **-11.71%** | -27.51% |
-| **Final Equity ($10k)** | **$5,746.16** | **$8,828.75** | — |
+| **Strategy Return** | **-45.82%** | **-12.42%** | -28.69% |
+| **Final Equity ($10k)** | **$5,418.36** | **$8,757.70** | — |
 | **Max Drawdown** | -67.52% | -48.83% | — |
-| **Sharpe Ratio** | N/A | **-0.17** | — |
+| **Sharpe Ratio** | N/A | **-0.18** | — |
 | **Trades Triggered** | 8 | 35 | 1 |
 | **Current Stance** | `Cash` | `Cash` | Holding |
 
