@@ -1008,3 +1008,9 @@ DAILY FINANCIAL BRIEFING: Tuesday, 08 December 2026 (2026-12-08 04:21:32)
 ================================================================================
 
 Error: GEMINI_API_KEY environment variable not found.
+
+================================================================================
+DAILY FINANCIAL BRIEFING: Wednesday, 09 December 2026 (2026-12-09 03:58:10)
+================================================================================
+
+Error: GEMINI_API_KEY environment variable not found.
