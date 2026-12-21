@@ -624,3 +624,4 @@ Timestamp_Local,Timestamp_UTC,Symbol,Company,Price_AUD,Previous_Close_AUD,Change
 2026-12-18 12:50:29,2026-12-18 01:50:29Z,CSL.AX,CSL Limited,197.39,195.95,+1.44,+0.73%,193.78,198.00,"1,218,919",OPEN,Gaining (+$1.44 / +0.73%) vs previous close
 2026-12-18 15:37:43,2026-12-18 04:37:43Z,CSL.AX,CSL Limited,197.03,195.95,+1.08,+0.55%,193.78,198.29,"1,442,525",OPEN,Gaining (+$1.08 / +0.55%) vs previous close
 2026-12-21 12:39:04,2026-12-21 01:39:04Z,CSL.AX,CSL Limited,193.36,196.94,-3.58,-1.82%,190.74,196.31,"212,291",OPEN,Easing (-$3.58 / -1.82%) vs previous close
+2026-12-21 15:44:15,2026-12-21 04:44:15Z,CSL.AX,CSL Limited,194.24,196.94,-2.70,-1.37%,190.74,196.31,"408,320",OPEN,Easing (-$2.70 / -1.37%) vs previous close
