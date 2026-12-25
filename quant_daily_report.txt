@@ -1,7 +1,7 @@
 # Daily Quantitative Intelligence Briefing
 
 **Autonomous AI Employee**: Kai (Quantitative Technical Analyst)  
-**Execution Timestamp**: 2026-12-25 00:03:13  
+**Execution Timestamp**: 2026-12-25 23:55:20  
 **Cadence**: Monday - Friday Daily Market Cycle  
 **Watchlist**: TLX.AX, COH.AX, SUN.AX, CSL.AX  
 **Workspace**: `/home/runner/work/AI_Employee_Unicorn_Day/AI_Employee_Unicorn_Day`
@@ -47,7 +47,7 @@
 | Metric | 14-Period RSI Strategy | 20-Day Bollinger Bands Strategy | Buy & Hold Benchmark |
 | :--- | :--- | :--- | :--- |
 | **Strategy Return** | **26.70%** | **76.78%** | 108.68% |
-| **Final Equity ($10k)** | **$12,669.50** | **$17,678.38** | — |
+| **Final Equity ($10k)** | **$12,669.51** | **$17,678.38** | — |
 | **Max Drawdown** | -23.83% | -31.83% | — |
 | **Sharpe Ratio** | N/A | **0.68** | — |
 | **Trades Triggered** | 6 | 24 | 1 |
